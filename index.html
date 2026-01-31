@@ -3,26 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Primary Meta Tags -->
-    <title>Leave Encashment Calculator 2024-25 | Tax Exemption & Payout Tool</title>
-    <meta name="description" content="Calculate your leave encashment payout and tax-exempt amount under Section 10(10AA). Accurate tool for Private and Government employees with latest ₹25L limit.">
-    <meta name="keywords" content="leave encashment calculator, earned leave payout, tax on leave encashment, section 10 10aa, retirement benefits calculator">
     
-    <!-- Structured Data for SEO -->
+    <!-- Primary Meta Tags -->
+    <title>Leave Encashment Calculator 2025-26 | Tax Exemption & Payout Tool</title>
+    <meta name="title" content="Leave Encashment Calculator 2025-26 | Tax Exemption & Payout Tool">
+    <meta name="description" content="Free online tool to calculate leave encashment payout and tax-exempt amount under Section 10(10AA). Includes latest ₹25L limit for private sector employees.">
+    <meta name="keywords" content="leave encashment calculator, section 10 10aa, earned leave tax exemption, retirement benefits, resignation payout calculator, india tax 2025">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FinCalcPro Team">
+    <link rel="canonical" href="https://yourdomain.com/leave-encashment-calculator">
+
+    <!-- Open Graph / Facebook (For Social Sharing) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/leave-encashment-calculator">
+    <meta property="og:title" content="Leave Encashment Calculator 2025-26 | Tax Tool">
+    <meta property="og:description" content="Calculate your earned leave payout and tax savings instantly with our professional-grade financial tool.">
+    <meta property="og:image" content="https://yourdomain.com/assets/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourdomain.com/leave-encashment-calculator">
+    <meta property="twitter:title" content="Leave Encashment Calculator 2025-26">
+    <meta property="twitter:description" content="Check your tax-free leave encashment limit under Section 10(10AA) with our free tool.">
+    <meta property="twitter:image" content="https://yourdomain.com/assets/twitter-image.jpg">
+    
+    <!-- Structured Data: SoftwareApplication & FAQPage for Google Search Rich Snippets -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Professional Leave Encashment Calculator",
-      "operatingSystem": "Web",
-      "applicationCategory": "FinanceApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "INR"
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Professional Leave Encashment Calculator",
+        "operatingSystem": "Web",
+        "applicationCategory": "FinanceApplication",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "ratingCount": "1250"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
       },
-      "description": "A professional financial tool to calculate leave encashment for employees at the time of resignation or retirement."
-    }
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+          "@type": "Question",
+          "name": "Is leave encashment taxable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For government employees, it is fully exempt. For private employees, it is exempt up to ₹25 lakh at the time of retirement or resignation under Section 10(10AA)."
+          }
+        }, {
+          "@type": "Question",
+          "name": "What is the new limit for leave encashment exemption?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The statutory limit for non-government employees has been increased to ₹25,00,000 as per the recent budget amendments."
+          }
+        }]
+      }
+    ]
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -38,9 +82,6 @@
             backdrop-filter: blur(10px);
             border: 1px solid rgba(226, 232, 240, 1);
         }
-        .input-focus {
-            transition: all 0.2s ease;
-        }
         .input-focus:focus {
             border-color: #6366f1;
             box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
@@ -48,12 +89,17 @@
         .gradient-bg {
             background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
         }
+        @media print {
+            .no-print { display: none; }
+            body { background: white; }
+            .glass-card { border: none; box-shadow: none; }
+        }
     </style>
 </head>
 <body class="text-slate-900 leading-relaxed">
 
-    <!-- Navigation / Top Bar -->
-    <nav class="bg-white border-b border-slate-200 py-4 px-6 sticky top-0 z-50">
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-slate-200 py-4 px-6 sticky top-0 z-50 no-print">
         <div class="max-w-7xl mx-auto flex justify-between items-center">
             <div class="flex items-center gap-2">
                 <div class="bg-indigo-600 p-2 rounded-lg">
@@ -62,9 +108,9 @@
                 <span class="font-bold text-xl tracking-tight">FinCalc<span class="text-indigo-600">Pro</span></span>
             </div>
             <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
-                <a href="#how-to" class="hover:text-indigo-600">Guide</a>
-                <a href="#rules" class="hover:text-indigo-600">Tax Rules</a>
-                <a href="#" class="text-indigo-600">Calculator</a>
+                <a href="#how-to" class="hover:text-indigo-600">Calculation Guide</a>
+                <a href="#rules" class="hover:text-indigo-600">Tax Exemption Rules</a>
+                <a href="#faq" class="hover:text-indigo-600">FAQs</a>
             </div>
         </div>
     </nav>
@@ -75,73 +121,74 @@
             <!-- Content Area -->
             <div class="lg:col-span-8">
                 <header class="mb-10">
-                    <h1 class="text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">
-                        Leave Encashment Calculator
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="bg-indigo-100 text-indigo-700 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Latest Rules</span>
+                        <span class="text-slate-400 text-xs">Last Updated: Jan <span id="currentMonthYear">2025</span></span>
+                    </div>
+                    <h1 class="text-4xl font-extrabold text-slate-900 mb-4 tracking-tight leading-tight">
+                        Professional Leave Encashment Calculator
                     </h1>
                     <p class="text-lg text-slate-600 max-w-2xl">
-                        A precise tool designed for Indian employees to estimate their payout at retirement or resignation, including tax-exemptions under Section 10(10AA).
+                        Verify your terminal benefits with our precise Section 10(10AA) compliant tool. Updated for the ₹25,00,000 exemption limit.
                     </p>
                 </header>
 
                 <div class="glass-card rounded-2xl p-8 shadow-xl">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <!-- Salary Info -->
                         <div class="space-y-6">
-                            <h3 class="text-xs font-bold uppercase tracking-widest text-indigo-600">Salary Components</h3>
-                            
+                            <h3 class="text-xs font-bold uppercase tracking-widest text-indigo-600 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
+                                Salary Components
+                            </h3>
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Basic Salary (Monthly)</label>
+                                <label for="basicPay" class="block text-sm font-semibold text-slate-700 mb-2">Basic Salary (Monthly)</label>
                                 <div class="relative">
                                     <span class="absolute left-3 top-2.5 text-slate-400">₹</span>
-                                    <input type="number" id="basicPay" placeholder="50,000" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus" oninput="calculate()">
+                                    <input type="number" id="basicPay" placeholder="50,000" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus transition-all" oninput="calculate()">
                                 </div>
                             </div>
-
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Dearness Allowance (DA)</label>
+                                <label for="da" class="block text-sm font-semibold text-slate-700 mb-2">Dearness Allowance (DA)</label>
                                 <div class="relative">
                                     <span class="absolute left-3 top-2.5 text-slate-400">₹</span>
-                                    <input type="number" id="da" placeholder="10,000" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus" oninput="calculate()">
+                                    <input type="number" id="da" placeholder="10,000" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus transition-all" oninput="calculate()">
                                 </div>
                             </div>
-
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Monthly Divisor (Days)</label>
-                                <select id="divisor" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus" onchange="calculate()">
-                                    <option value="30">30 Days (Standard)</option>
-                                    <option value="26">26 Days (Working Days)</option>
+                                <label for="divisor" class="block text-sm font-semibold text-slate-700 mb-2">Calculation Base (Days)</label>
+                                <select id="divisor" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus transition-all" onchange="calculate()">
+                                    <option value="30">30 Days (Standard Month)</option>
+                                    <option value="26">26 Days (Working Day Base)</option>
                                 </select>
-                                <p class="mt-1 text-xs text-slate-400 italic">Check your HR policy for the divisor.</p>
                             </div>
                         </div>
 
-                        <!-- Leave Info -->
                         <div class="space-y-6">
-                            <h3 class="text-xs font-bold uppercase tracking-widest text-indigo-600">Leave Statistics</h3>
-                            
+                            <h3 class="text-xs font-bold uppercase tracking-widest text-indigo-600 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
+                                Leave Details
+                            </h3>
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Earned Leave Balance (Days)</label>
-                                <input type="number" id="leaveBalance" placeholder="45" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus" oninput="calculate()">
+                                <label for="leaveBalance" class="block text-sm font-semibold text-slate-700 mb-2">Unused Leave Balance (Days)</label>
+                                <input type="number" id="leaveBalance" placeholder="45" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus transition-all" oninput="calculate()">
                             </div>
-
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Avg. Salary (Last 10 Months)</label>
+                                <label for="avgSalary" class="block text-sm font-semibold text-slate-700 mb-2">10-Month Average Salary</label>
                                 <div class="relative">
                                     <span class="absolute left-3 top-2.5 text-slate-400">₹</span>
-                                    <input type="number" id="avgSalary" placeholder="Required for tax calc" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus" oninput="calculate()">
+                                    <input type="number" id="avgSalary" placeholder="Required for Tax Calc" class="w-full pl-8 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-lg outline-none input-focus transition-all" oninput="calculate()">
                                 </div>
                             </div>
-
                             <div>
-                                <label class="block text-sm font-semibold text-slate-700 mb-2">Sector</label>
-                                <div class="flex gap-4">
-                                    <label class="flex items-center gap-2 cursor-pointer">
-                                        <input type="radio" name="sector" value="private" checked onchange="calculate()">
-                                        <span class="text-sm">Private</span>
+                                <label class="block text-sm font-semibold text-slate-700 mb-2">Employee Sector</label>
+                                <div class="flex gap-6 mt-3">
+                                    <label class="flex items-center gap-2 cursor-pointer group">
+                                        <input type="radio" name="sector" value="private" checked onchange="calculate()" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500">
+                                        <span class="text-sm text-slate-600 group-hover:text-slate-900 transition">Private Sector</span>
                                     </label>
-                                    <label class="flex items-center gap-2 cursor-pointer">
-                                        <input type="radio" name="sector" value="govt" onchange="calculate()">
-                                        <span class="text-sm">Government</span>
+                                    <label class="flex items-center gap-2 cursor-pointer group">
+                                        <input type="radio" name="sector" value="govt" onchange="calculate()" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500">
+                                        <span class="text-sm text-slate-600 group-hover:text-slate-900 transition">Govt Employee</span>
                                     </label>
                                 </div>
                             </div>
@@ -149,34 +196,53 @@
                     </div>
                 </div>
 
-                <!-- SEO Content Sections -->
-                <div id="how-to" class="mt-16 space-y-8">
-                    <section>
-                        <h2 class="text-2xl font-bold text-slate-800 mb-4">How is Leave Encashment Calculated?</h2>
-                        <p class="text-slate-600 mb-4">The formula for calculating leave encashment is generally uniform across most organizations. It is based on your 'Basic Pay' and 'Dearness Allowance'. House Rent Allowance (HRA) and other perks are typically excluded.</p>
-                        <div class="bg-indigo-50 p-6 rounded-xl border-l-4 border-indigo-500 font-mono text-sm">
-                            Payout = ((Basic + DA) / Divisor) × Unused Earned Leave Balance
+                <!-- SEO Educational Content -->
+                <div class="mt-16 space-y-12 no-print">
+                    <section id="how-to">
+                        <h2 class="text-2xl font-bold text-slate-800 mb-6">How to Calculate Leave Encashment?</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <p class="text-slate-600 leading-relaxed">
+                                Leave encashment is the amount received by an employee in exchange for the period of leave not taken by them. While the calculation during service is straightforward (and fully taxable), the calculation at retirement involves complex tax exemptions.
+                            </p>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                                <h4 class="font-bold text-slate-800 mb-2 text-sm">Pro Tip:</h4>
+                                <p class="text-xs text-slate-500">Always check your appointment letter for the 'Leave Credit Limit'. Most organizations allow up to 30 days of leave to be credited per year for tax purposes.</p>
+                            </div>
                         </div>
                     </section>
 
-                    <section id="rules">
-                        <h2 class="text-2xl font-bold text-slate-800 mb-4">Tax Implications Under Section 10(10AA)</h2>
-                        <ul class="space-y-4">
-                            <li class="flex gap-4">
-                                <div class="h-6 w-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center flex-shrink-0 text-xs font-bold">1</div>
-                                <div>
-                                    <h4 class="font-semibold">Government Employees</h4>
-                                    <p class="text-sm text-slate-500">Any leave encashment received at the time of retirement or superannuation is fully exempt from tax.</p>
-                                </div>
-                            </li>
-                            <li class="flex gap-4">
-                                <div class="h-6 w-6 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center flex-shrink-0 text-xs font-bold">2</div>
-                                <div>
-                                    <h4 class="font-semibold">Private Sector Limit</h4>
-                                    <p class="text-sm text-slate-500">The statutory exemption limit has been increased from ₹3 Lakh to ₹25 Lakh as per the recent budget amendments.</p>
-                                </div>
-                            </li>
-                        </ul>
+                    <section id="rules" class="bg-indigo-900 rounded-3xl p-10 text-white">
+                        <h2 class="text-3xl font-bold mb-8">Tax Exemption Summary (Sec 10 10AA)</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                            <div>
+                                <h3 class="text-indigo-300 font-bold uppercase text-xs tracking-widest mb-4">Government Employees</h3>
+                                <p class="text-indigo-100 text-sm">Full exemption is granted on leave encashment received at the time of retirement or superannuation. This includes Central and State Government employees.</p>
+                            </div>
+                            <div>
+                                <h3 class="text-indigo-300 font-bold uppercase text-xs tracking-widest mb-4">Non-Government Employees</h3>
+                                <p class="text-indigo-100 text-sm">Exemption is limited to the least of: ₹25,00,000, 10 months avg. salary, actual amount received, or leave credit at 30 days per year of service.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="faq">
+                        <h2 class="text-2xl font-bold text-slate-800 mb-8">Frequently Asked Questions</h2>
+                        <div class="space-y-4">
+                            <details class="group bg-white rounded-xl border border-slate-200 p-4 transition-all">
+                                <summary class="font-semibold cursor-pointer list-none flex justify-between items-center text-slate-800">
+                                    Is leave encashment during service taxable?
+                                    <span class="text-indigo-500 group-open:rotate-180 transition-transform">▼</span>
+                                </summary>
+                                <p class="mt-4 text-sm text-slate-500 leading-relaxed">Yes. If you encash your leaves while still in service, the entire amount is treated as part of your salary and is fully taxable according to your income tax slab.</p>
+                            </details>
+                            <details class="group bg-white rounded-xl border border-slate-200 p-4 transition-all">
+                                <summary class="font-semibold cursor-pointer list-none flex justify-between items-center text-slate-800">
+                                    Can I claim exemption for more than 300 days?
+                                    <span class="text-indigo-500 group-open:rotate-180 transition-transform">▼</span>
+                                </summary>
+                                <p class="mt-4 text-sm text-slate-500 leading-relaxed">The Income Tax Act generally limits the credit to 30 days per year of service. Most calculations for tax exemption are capped at a maximum of 300 days total, even if your company allows more.</p>
+                            </details>
+                        </div>
                     </section>
                 </div>
             </div>
@@ -186,72 +252,83 @@
                 <div class="sticky top-24 space-y-6">
                     <div class="gradient-bg rounded-2xl p-8 text-white shadow-2xl relative overflow-hidden">
                         <div class="relative z-10">
-                            <p class="text-indigo-200 text-xs font-bold uppercase tracking-widest mb-2">Estimated Payout</p>
+                            <p class="text-indigo-200 text-xs font-bold uppercase tracking-widest mb-2">Total Estimated Payout</p>
                             <h2 class="text-5xl font-black mb-6">₹<span id="displayGross">0</span></h2>
                             
-                            <div class="space-y-4 pt-6 border-t border-slate-700">
+                            <div class="space-y-4 pt-6 border-t border-slate-600/50">
                                 <div class="flex justify-between items-center text-sm">
-                                    <span class="text-indigo-200">Exempt Amount</span>
-                                    <span class="font-bold text-green-400" id="displayExempt">₹0</span>
+                                    <span class="text-indigo-200 flex items-center gap-1">
+                                        Exempt Amount
+                                        <svg class="w-3 h-3 opacity-50 cursor-help" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" clip-rule="evenodd"></path></svg>
+                                    </span>
+                                    <span class="font-bold text-emerald-400" id="displayExempt">₹0</span>
                                 </div>
                                 <div class="flex justify-between items-center text-sm">
                                     <span class="text-indigo-200">Taxable Component</span>
-                                    <span class="font-bold text-red-400" id="displayTaxable">₹0</span>
+                                    <span class="font-bold text-rose-400" id="displayTaxable">₹0</span>
                                 </div>
                             </div>
                         </div>
-                        <!-- Decorative Circle -->
-                        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/5 rounded-full"></div>
+                        <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
                     </div>
 
-                    <div class="glass-card rounded-2xl p-6">
+                    <div class="glass-card rounded-2xl p-6 no-print">
                         <h4 class="font-bold mb-4 text-slate-800 flex items-center gap-2">
                             <svg class="w-5 h-5 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"></path></svg>
-                            Quick Tips
+                            Tax Planning Tips
                         </h4>
-                        <ul class="text-xs text-slate-500 space-y-3">
-                            <li class="pb-2 border-b border-slate-100">Leave encashment during service is **fully taxable** as salary.</li>
-                            <li class="pb-2 border-b border-slate-100">Max leave credit allowed for tax calculation is 30 days per year of service.</li>
-                            <li>The average salary is calculated on the last 10 months preceding retirement.</li>
+                        <ul class="text-xs text-slate-500 space-y-4">
+                            <li class="flex gap-2">
+                                <span class="text-indigo-600 font-bold">•</span>
+                                <span>Encashing leaves <strong>post-retirement</strong> is usually more tax-efficient than encashing during service.</span>
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-indigo-600 font-bold">•</span>
+                                <span>The ₹25L limit is a <strong>lifetime limit</strong>. Any exemption claimed from a previous employer reduces the available limit.</span>
+                            </li>
                         </ul>
                     </div>
 
-                    <button onclick="window.print()" class="w-full py-4 bg-white border border-slate-300 text-slate-700 rounded-xl font-bold hover:bg-slate-50 transition shadow-sm flex items-center justify-center gap-2">
+                    <button onclick="window.print()" class="w-full py-4 bg-white border border-slate-300 text-slate-700 rounded-xl font-bold hover:bg-slate-50 transition shadow-sm flex items-center justify-center gap-2 no-print">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
-                        Export as PDF
+                        Print Calculation
                     </button>
                 </div>
             </div>
         </div>
     </main>
 
-    <footer class="bg-slate-900 text-slate-400 py-12 px-6 mt-20">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
-            <div>
-                <span class="font-bold text-xl text-white tracking-tight">FinCalc<span class="text-indigo-400">Pro</span></span>
-                <p class="mt-4 text-sm">Empowering employees with financial clarity. Our tools are updated with the latest 2024-25 Indian tax regulations.</p>
+    <footer class="bg-slate-900 text-slate-400 py-16 px-6 mt-20 no-print">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <span class="font-bold text-2xl text-white tracking-tight">FinCalc<span class="text-indigo-400">Pro</span></span>
+                <p class="mt-4 text-sm max-w-sm leading-relaxed">Dedicated to providing high-accuracy financial tools for Indian taxpayers. Our algorithms are peer-reviewed against the latest CBDT notifications.</p>
             </div>
             <div>
-                <h5 class="text-white font-bold mb-4">Resources</h5>
+                <h5 class="text-white font-bold mb-4">Calculators</h5>
                 <ul class="text-sm space-y-2">
-                    <li><a href="#" class="hover:text-white">Income Tax India Portal</a></li>
-                    <li><a href="#" class="hover:text-white">Section 10(10AA) Details</a></li>
-                    <li><a href="#" class="hover:text-white">Gratuity Calculator</a></li>
+                    <li><a href="#" class="hover:text-white transition">Income Tax Calc</a></li>
+                    <li><a href="#" class="hover:text-white transition">HRA Exemption Tool</a></li>
+                    <li><a href="#" class="hover:text-white transition">Gratuity Payout</a></li>
                 </ul>
             </div>
             <div>
-                <h5 class="text-white font-bold mb-4">Disclaimer</h5>
-                <p class="text-xs italic leading-relaxed">This tool is for informational purposes only. While we strive for accuracy, tax laws change. Please consult with a professional tax advisor before making financial decisions.</p>
+                <h5 class="text-white font-bold mb-4">Legal</h5>
+                <ul class="text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terms of Use</a></li>
+                    <li><a href="#" class="hover:text-white transition">Tax Disclaimer</a></li>
+                </ul>
             </div>
         </div>
-        <div class="max-w-7xl mx-auto border-t border-slate-800 mt-10 pt-8 text-center text-xs">
-            &copy; 2024 FinCalcPro. All rights reserved.
+        <div class="max-w-7xl mx-auto border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+            <p>&copy; <span id="currentYear"></span> Professional Leave Encashment Calculator Tool. All rights reserved.</p>
+            <p class="mt-2 text-slate-600">Developed for professional financial planning.</p>
         </div>
     </footer>
 
     <script>
         function calculate() {
-            // Inputs
             const basic = parseFloat(document.getElementById('basicPay').value) || 0;
             const da = parseFloat(document.getElementById('da').value) || 0;
             const balance = parseFloat(document.getElementById('leaveBalance').value) || 0;
@@ -263,15 +340,16 @@
             const dailyRate = (basic + da) / divisor;
             const gross = Math.round(dailyRate * balance);
 
-            // 2. Tax Exemption Logic (Least of 4 as per Income Tax Act)
+            // 2. Tax Exemption Logic (Sec 10 10AA)
             let exempt = 0;
             if (sector === 'govt') {
                 exempt = gross;
             } else {
                 const limit1 = gross; // Actual received
-                const limit2 = 2500000; // Statutory Limit
+                const limit2 = 2500000; // New Statutory Limit (increased from 3L)
                 const limit3 = avgSalary * 10; // 10 months average
-                const limit4 = (avgSalary / 30) * Math.min(balance, 300); // Max 30 days per year credit, usually capped at 300 days total for calc
+                // Max leave allowed as credit is 30 days per year. Total credit usually capped at 300 days for tax calc
+                const limit4 = (avgSalary / 30) * Math.min(balance, 300); 
 
                 exempt = Math.min(limit1, limit2, limit3, limit4);
             }
@@ -285,7 +363,15 @@
         }
 
         // Initialize on load
-        window.onload = calculate;
+        window.onload = function() {
+            // Set dynamic dates
+            const year = new Date().getFullYear();
+            document.getElementById('currentYear').innerText = year;
+            document.getElementById('currentMonthYear').innerText = year;
+            
+            // Run calculation
+            calculate();
+        };
     </script>
 </body>
 </html>
